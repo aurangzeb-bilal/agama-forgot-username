@@ -33,7 +33,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -71,7 +71,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -109,7 +109,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -144,7 +144,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -182,7 +182,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -215,7 +215,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -255,7 +255,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -288,7 +288,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -374,7 +374,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -407,7 +407,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -449,7 +449,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -482,7 +482,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -490,8 +490,8 @@
 			"id": "rrfNode-b4a4300d-64d4-4f89-8f4c-01cb3fdd2b27",
 			"type": "rrfNode",
 			"position": {
-				"x": 3280,
-				"y": 288
+				"x": 3281.563535218851,
+				"y": 295.8176760942571
 			},
 			"data": {
 				"id": "rrfNode-b4a4300d-64d4-4f89-8f4c-01cb3fdd2b27",
@@ -517,9 +517,10 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
-			"selected": false
+			"selected": false,
+			"dragging": false
 		},
 		{
 			"id": "finishNode-ce7d62ca-b4fd-4bde-bd7d-1c41b5931c2e",
@@ -544,16 +545,16 @@
 					"hasComment": true,
 					"comment": "",
 					"flowfilename": "",
-					"returnVariable": "username",
+					"returnVariable": "UsernameSent",
 					"nodeIcon": "material-symbols:line-end-square-rounded",
-					"finishMode": "withVariable"
+					"finishMode": "withFailure"
 				}
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
-			"selected": false
+			"selected": true
 		},
 		{
 			"id": "assignmentNode-17a2a058-28cc-46f8-a3da-d72eb56a5ae9",
@@ -590,7 +591,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		},
@@ -623,9 +624,9 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
-			"selected": true
+			"selected": false
 		},
 		{
 			"id": "finishNode-447ada9a-3509-4c1d-9cdf-6976e55aa353",
@@ -657,7 +658,7 @@
 			},
 			"measured": {
 				"width": 170,
-				"height": 124
+				"height": 123
 			},
 			"selected": false
 		}
@@ -988,8 +989,8 @@
 		}
 	],
 	"viewport": {
-		"x": -1854,
-		"y": 314,
-		"zoom": 1
+		"x": -593.4203539866719,
+		"y": 173.15322270564448,
+		"zoom": 0.5243207726892503
 	}
 }
