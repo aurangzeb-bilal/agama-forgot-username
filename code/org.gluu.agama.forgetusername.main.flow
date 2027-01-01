@@ -18,7 +18,8 @@ When userData is not null
      sendMailed = Call forgetusernameService sendUsernameEmail email username lang
      Log "@info Email send to user++++"
      RRF "acknowledgementEmail.ftlh" uiFeedback
-     Finish username
+     it_yatxy = {success:false, error: "UsernameSent"}
+     Finish it_yatxy
 Otherwise
      // Assigns the error message for logs or display later
      uiFeedback.errorMessage = "Invalid email address. User does not exist."
